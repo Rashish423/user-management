@@ -1,0 +1,20 @@
+{
+  "name": "user-management",
+  "version": "1.0.0",
+  "description": "User Management Application - Monorepo with React/Next.js frontend and FastAPI backend",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/web",
+    "dev:all": "concurrently \"npm run dev -w apps/web\" \"npm run dev -w apps/api\"",
+    "build": "npm run build -w apps/web",
+    "lint": "npm run lint -w apps/web",
+    "type-check": "npm run type-check -w apps/web"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
